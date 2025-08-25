@@ -1,0 +1,6 @@
+# Ignorar o programa compilado
+scrabble
+*.o
+
+# Ignorar configurações do editor VS Code
+.vscode/
